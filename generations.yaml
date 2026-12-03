@@ -1,0 +1,12 @@
+references:
+  - "https://en.wikipedia.org/wiki/Mercedes-Benz_Sprinter"
+
+generations:
+  - name: "Second Generation (NCV3, W906)"
+    start_year: 2006
+    end_year: 2018
+    description: "Large van with OM646, OM651 and OM642 diesels, and the M272 V6 gasoline engine in some markets."
+  - name: "Third Generation (VS30, W907/W910)"
+    start_year: 2018
+    end_year: null
+    description: "Large van with OM651 and OM654 four-cylinder and OM642 V6 diesels, front- or rear-wheel drive, and the electric eSprinter."
