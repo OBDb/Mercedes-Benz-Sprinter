@@ -1,0 +1,32 @@
+command_id: 7E0.0104
+test_cases:
+- expected_values:
+    LOAD_PCT: 0
+  response: '7E803410400'
+- expected_values:
+    LOAD_PCT: 100
+  response: 7E8034104FF
+- expected_values:
+    LOAD_PCT: 59.21569
+  response: |-
+    7E903410497
+    7E803410495
+    7EC03410497
+- expected_values:
+    LOAD_PCT: 60
+  response: |-
+    7E903410499
+    7E80341049B
+    7EC03410499
+- expected_values:
+    LOAD_PCT: 60.39216
+  response: |-
+    7EC03410499
+    7E903410499
+    7E80341049A
+- expected_values:
+    LOAD_PCT: 60.78431
+  response: |-
+    7EC0341049A
+    7E90341049A
+    7E80341049B
