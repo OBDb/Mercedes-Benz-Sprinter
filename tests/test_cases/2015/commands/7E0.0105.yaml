@@ -1,0 +1,32 @@
+command_id: 7E0.0105
+test_cases:
+- expected_values:
+    ECT: -2
+  response: '7E803410526'
+- expected_values:
+    ECT: 0
+  response: '7E803410528'
+- expected_values:
+    ECT: 4
+  response: 7E80341052C
+- expected_values:
+    ECT: 8
+  response: '7E803410530'
+- expected_values:
+    ECT: 10
+  response: '7E803410532'
+- expected_values:
+    ECT: 13
+  response: '7E803410535'
+- expected_values:
+    ECT: 15
+  response: '7E803410537'
+- expected_values:
+    ECT: 18
+  response: 7E80341053A
+- expected_values:
+    ECT: 20
+  response: 7E80341053C
+- expected_values:
+    ECT: 22
+  response: 7E80341053E
