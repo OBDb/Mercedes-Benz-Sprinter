@@ -1,11 +1,8 @@
 command_id: 7E0.0111
 test_cases:
 - expected_values:
-    TP: 88.62745
-  response: 7E8034111E2
-- expected_values:
-    TP: 91.37255
-  response: 7E8034111E9
+    TP: 52.54902
+  response: '7E803411186'
 - expected_values:
     TP: 93.72549
   response: 7E8034111EF
